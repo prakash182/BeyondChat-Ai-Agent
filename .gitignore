@@ -1,0 +1,13 @@
+# Root gitignore
+
+# Ignore all .env files in any folder
+.env
+**/.env
+
+# Ignore dependency folders
+node_modules/
+**/node_modules/
+
+# Ignore logs and OS files
+*.log
+.DS_Store
