@@ -4,8 +4,8 @@ import Groq from 'groq-sdk';
 
 // CONFIGURATION
 const GROQ_API_KEY = process.env.GROQ_API_KEY; 
-const API_URL = "http://https://beyondchats-api-9t1a.onrender.com/api/articles"; 
-
+// Current Code (Line 7) - THIS WILL FAIL
+const API_URL = "https://beyondchats-api-9t1a.onrender.com/api/articles";
 const groq = new Groq({ apiKey: GROQ_API_KEY });
 
 // --- HARDCODED COMPETITOR DATA (To ensure it works without scraping) ---
