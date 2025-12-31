@@ -4,7 +4,7 @@ import { scrapeContent } from "./scrapeReference.js";
 import { rewriteArticle } from "./llmService.js";
 
 const run = async () => {
-  const { data: articles } = await axios.get("http://localhost:5000/api/articles");
+  const { data: articles } = await axios.get("http://https://beyondchats-api-9t1a.onrender.com/api/articles");
 
   for (let article of articles) {
     if (article.isGenerated) continue;
@@ -15,7 +15,7 @@ const run = async () => {
 
     const newContent = await rewriteArticle(article.content, ref1, ref2);
 
-    await axios.post("http://localhost:5000/api/articles", {
+    await axios.post("http://https://beyondchats-api-9t1a.onrender.com/api/articles", {
       title: article.title,
       content: newContent,
       references: links,

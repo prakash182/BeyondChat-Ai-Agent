@@ -8,7 +8,7 @@ const ArticleDetails = () => {
 
   useEffect(() => {
     axios
-      .get(`http://localhost:5000/api/articles/${id}`)
+      .get(`http://https://beyondchats-api-9t1a.onrender.com/api/articles/${id}`)
       .then((res) => setArticle(res.data))
       .catch((err) => console.error(err));
   }, [id]);

@@ -4,7 +4,7 @@ import Groq from 'groq-sdk';
 
 // CONFIGURATION
 const GROQ_API_KEY = process.env.GROQ_API_KEY; 
-const API_URL = "http://localhost:5000/api/articles"; 
+const API_URL = "http://https://beyondchats-api-9t1a.onrender.com/api/articles"; 
 
 const groq = new Groq({ apiKey: GROQ_API_KEY });
 

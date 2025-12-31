@@ -25,7 +25,7 @@ app.use("/api/articles", articleRoutes);
 
 // ---------------------------------------------------------
 // 3. NEW ENDPOINT: Search the AI Results
-// URL: http://localhost:5000/api/ai-search?q=chatbot
+// URL: http://https://beyondchats-api-9t1a.onrender.com/api/ai-search?q=chatbot
 // ---------------------------------------------------------
 app.get('/api/ai-search', (req, res) => {
     try {
@@ -66,5 +66,5 @@ app.get('/api/ai-search', (req, res) => {
 
 app.listen(5000, () => {
   console.log("Server running on port 5000");
-  console.log("✅ AI Search Route: http://localhost:5000/api/ai-search?q=test");
+  console.log("✅ AI Search Route: http://https://beyondchats-api-9t1a.onrender.com/api/ai-search?q=test");
 });

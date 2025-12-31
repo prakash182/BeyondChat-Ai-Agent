@@ -131,7 +131,7 @@ echo "PORT=5000" >> .env
 # Start the server
 node server.js
 
-Server runs on: http://localhost:5000
+Server runs on: http://(https://beyondchats-api-9t1a.onrender.com)
 
 2. Scraper & AI Agent Setup
 This step populates your database with data.

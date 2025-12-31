@@ -17,7 +17,7 @@ function App() {
 
     try {
       // Connect to your Backend API
-      const response = await axios.get(`http://localhost:5000/api/ai-search?q=${query}`);
+      const response = await axios.get(`http://https://beyondchats-api-9t1a.onrender.com/api/ai-search?q=${query}`);
       setResults(response.data.results);
       if (response.data.results.length === 0) {
         setError("No results found. Try keywords like 'chatbot', 'pricing', or 'support'.");
